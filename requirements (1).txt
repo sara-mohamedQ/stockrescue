@@ -1,0 +1,5 @@
+streamlit==1.68.0
+pandas==3.0.5
+numpy==2.5.3
+altair==6.3.0
+groq==1.7.0
